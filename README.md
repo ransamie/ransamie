@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Ransom! 👋
 
-<!--
-**ransamie/ransamie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Full-Stack Developer and a 400-level Computer Engineering student. I am passionate about building practical software solutions that range from web scraping automation to local network communication tools. I love bridging the gap between robust backend architecture and highly intuitive user interfaces.
 
-Here are some ideas to get you started:
+### 🚀 What I'm Currently Working On
+* **AI LinkedIn Lead Generator:** A Chrome extension designed to scrape browser data, collect leads, generate personalized emails via AI, and export them directly to Google Sheets.
+* **SmartSweep AI:** A React and Electron-based desktop utility that analyzes system space, identifies redundant items, and clears temporary application files.
+* **Church Intercom System:** An open-source mobile communication platform utilizing Node.js and Socket.io to connect volunteer and media teams over local networks.
+* **Ransamie Digital Creations:** A full-stack Next.js web portfolio with a headless CMS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Languages and Tools
+* **Frontend:** React, Next.js, HTML, CSS, UI/UX Design (Canva/GIMP)
+* **Backend & Systems:** Node.js, Express, Socket.io, Electron, Python, Google Apps Script
+* **Concepts:** System Health Diagnostics, Web Scraping, AI Integration, Network Architecture
+
+### 📫 Let's Connect
+* **LinkedIn:** www.linkedin.com/in/ransomakpan
