@@ -6,7 +6,7 @@ I am a Full-Stack Developer and a 400-level Computer Engineering student. I am p
 * **AI LinkedIn Lead Generator:** A Chrome extension designed to scrape browser data, collect leads, generate personalized emails via AI, and export them directly to Google Sheets.
 * **SmartSweep AI:** A React and Electron-based desktop utility that analyzes system space, identifies redundant items, and clears temporary application files.
 * **Church Intercom System:** An open-source mobile communication platform utilizing Node.js and Socket.io to connect volunteer and media teams over local networks.
-* **Ransamie Digital Creations:** A full-stack Next.js web portfolio with a headless CMS.
+* **Ransamie Digital Creations Website:** A full-stack Next.js web portfolio with a headless CMS with Sanity Studio.
 
 ### 🛠️ Languages and Tools
 * **Frontend:** React, Next.js, HTML, CSS, UI/UX Design (Canva/GIMP)
