@@ -1,6 +1,6 @@
 # Hi there, I'm Ransom! 👋
 
-I am a Full-Stack Developer and a 400-level Computer Engineering student. I am passionate about building practical software solutions that range from web scraping automation to local network communication tools. I love bridging the gap between robust backend architecture and highly intuitive user interfaces.
+I am a Full-Stack Developer and a 500-level Computer Engineering student. I am skillful in using artificial intelligence agentic development to build practical software solutions that range from web scraping automation to local network communication tools. I love bridging the gap between robust backend architecture and highly intuitive user interfaces.
 
 ### 🚀 What I'm Currently Working On
 * **SmartSweep AI:** A React and Electron-based desktop utility that analyzes system space, identifies redundant items, and clears temporary application files.
